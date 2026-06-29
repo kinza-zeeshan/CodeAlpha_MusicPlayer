@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spotify UI Player</title>
+<link rel="stylesheet" href="css/music.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="sidebar">
+    <h2><img src="images/logo.png" alt="images"> Melody</h2>
+    <ul>
+      <li>Home</li>
+      <li>Search</li>
+      <li>Library</li>
+    </ul>
+  </div>
+
+
+  <div class="main">
+
+    <div class="playlist-header">
+      <img src="images/logo.png">
+      <div>
+        <h1>Chill Vibes</h1>
+        <p>Relax and enjoy music</p>
+        <button onclick="playSong()">▶ Play</button>
+      </div>
+    </div>
+
+    <!-- Song List -->
+    <div class="songs" id="songList"></div>
+
+  </div>
+
+  <!-- Right Panel -->
+  <div class="right">
+    <h3>Now Playing</h3>
+    <img id="cover" src="images/ed.jpg">
+    <h4 id="title">Song Name</h4>
+    <p id="artist">Artist</p>
+  </div>
+
+</div>
+
+<!-- Bottom Player -->
+<div class="player">
+
+  <div class="song-info">
+    <span id="bottomTitle">Song</span>
+  </div>
+
+  <div class="controls">
+    <button onclick="prevSong()">⏮</button>
+    <button onclick="playSong()">⏯</button>
+    <button onclick="nextSong()">⏭</button>
+  </div>
+
+  <input type="range" id="progress" value="0">
+
+</div>
+
+<audio id="audio"></audio>
+
+<script src="js/music.js"></script>
+</body>
+</html>
